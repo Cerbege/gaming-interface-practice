@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 1rem 2rem;           
+    background-color: black;       
+    color: purple;                
+    position: sticky;            
+    top: 0;
+    width: 100%;
+    z-index: 1000;               
+}
+
+.nav-links {
+    font-family: 'Inter', sans-serif;
+    display: flex; 
+    list-style: none; 
+    gap: 100px; 
+    margin: 0;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.nav-links:hover {
+transform: scale(1.05);
+}
+
+.nav-links a {
+    color: white; 
+    text-decoration: none; 
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: purple; 
+}
+
+.img-1 img {
+    height: 70px; 
+    width: auto;
+}
+
+.img-2 img {
+    height: 45px;
+    width: auto;
+}
+
+
+/* Hero */
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+
+}
+
+.image-frame {
+    color: white;
+    justify-content: center;
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    background-color: black;
+    border: 3px solid purple;
+    border-radius: 30px;
+    box-shadow: 0 0 20px rgba(128, 0, 128, 0.5);
+}
+
+.image-frame img {
+    width: 500px;           
+    height: 450px;         
+    object-fit: cover;      
+    border-radius: 8px;     
+    transition: 0.3s;       
+}
+
+.image-frame img:hover {
+    transform: scale(1.05);
+    border: 2px solid white;
+}
+
+.game-card {
+    width: 500px;
+    background-color: #111; 
+    border-radius: 12px;
+    overflow: hidden; 
+    transition: 0.3s;
+    border: 1px solid #333;
+    text-align: center; 
+}
+
+.game-card:hover {
+    border-color: purple;
+    transform: translateY(-10px); 
+}
+
+.game-info {
+    padding: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.game-info h3 {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.game-info .release-date {
+    color: #888; 
+    font-size: 0.9rem;
+}
+
+.game-info .price {
+    color: #a020f0; 
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
